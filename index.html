@@ -1,94 +1,723 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gichuru Memorial School</title>
-  <meta name="description" content="Official website of Gichuru Memorial School offering academic excellence and community services." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Gichuru Memorial Senior School - Excellence in Education. Located in Kikuyu, we offer quality CBC education with strong values and holistic development.">
+  <meta name="keywords" content="Gichuru Memorial, Senior School, Kikuyu, CBC, Education, Kenya">
+  <title>Home - Gichuru Memorial Senior School</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <header class="navbar">
+
+  <!-- Navigation -->
+  <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="logo">
-        <img src="logo.png" alt="Gichuru Memorial" class="nav-logo logo-processed" />
-        <span class="logo-text">Gichuru Memorial School</span>
+        <img src="logo.png" alt="Gichuru Memorial School Logo" class="nav-logo">
       </a>
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="academics.html" class="nav-link">Academics</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
+
       <button class="menu-toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
-    </div>
-  </header>
 
-  <section class="hero-carousel" style="background-image:url('hero1.svg');">
-    <div class="carousel-overlay">
-      <h1>Welcome to Gichuru Memorial School</h1>
-      <p>Empowering learners through excellence and community.</p>
-    </div>
-  </section>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li class="dropdown">
+          <a href="about.html" class="nav-link">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html">Overview</a></li>
+            <li><a href="description.html">Description of the School</a></li>
+            <li><a href="about.html#management">The Management</a></li>
+            <li><a href="about.html#chapel">The Chapel</a></li>
+            <li><a href="about.html#gallery">Photo Gallery</a></li>
+            <li><a href="uniform.html">School Uniform</a></li>
+            <li><a href="assessment.html">Teaching/Learning Assessment</a></li>
+          </ul>
+        </li>
+        <li><a href="academics.html" class="nav-link">Academics</a></li>
+        <li class="dropdown">
+          <a href="departments.html" class="nav-link">Departments</a>
+          <ul class="dropdown-menu">
+            <li><a href="departments.html">All Departments</a></li>
+            <li><a href="library.html">Library</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="clubs.html">Clubs & Societies</a></li>
 
-  <main class="container section">
-    <h2>Our Programs</h2>
-    <div class="grid grid-3">
-      <div class="card animate-in">
-        <h3>Primary Education</h3>
-        <p>Strong foundations for lifelong learning.</p>
-      </div>
-      <div class="card animate-in">
-        <h3>Secondary Education</h3>
-        <p>Preparing students for higher studies and careers.</p>
-      </div>
-      <div class="card animate-in">
-        <h3>Extracurricular</h3>
-        <p>Sports, arts, and clubs fostering holistic growth.</p>
-      </div>
+            <li><a href="sports.html">Games & Sports</a></li>
+            <li><a href="welfare.html">Student Welfare</a></li>
+            <li><a href="counseling.html">Guidance & Counseling</a></li>
+            <li><a href="ict.html">ICT Department</a></li>
+            <li><a href="labs.html">Science Laboratories</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="finance.html" class="nav-link">Finance</a>
+          <ul class="dropdown-menu">
+            <li><a href="finance.html#tenders">Tenders</a></li>
+            <li><a href="finance.html#fees">Fee Payment</a></li>
+            <li><a href="finance.html#donate">Donations</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="https://wa.me/254790268040" target="_blank" class="nav-link whatsapp-nav-icon"
+            aria-label="WhatsApp"><img src="whatsapp.png" alt="WhatsApp" loading="lazy"></a></li>
+      </ul>
     </div>
-  </main>
+  </nav>
 
-  <footer class="footer">
-    <div class="footer-content container">
-      <div class="footer-section">
-        <h3>Contact</h3>
-        <p>123 School Road, City, Country</p>
-        <p>Phone: +123 456 7890</p>
-        <p>Email: info@gichuru.edu</p>
-      </div>
-      <div class="footer-section">
-        <h3>Quick Links</h3>
-        <a href="index.html" class="footer-link">Home</a>
-        <a href="about.html" class="footer-link">About</a>
-        <a href="academics.html" class="footer-link">Academics</a>
-        <a href="contact.html" class="footer-link">Contact</a>
-      </div>
-      <div class="footer-section">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="#" class="social-icon"><svg><!-- placeholder --></svg></a>
-          <a href="#" class="social-icon"><svg><!-- placeholder --></svg></a>
-          <a href="#" class="social-icon"><svg><!-- placeholder --></svg></a>
-          <a href="#" class="social-icon"><svg><!-- placeholder --></svg></a>
-          <a href="#" class="social-icon"><svg><!-- placeholder --></svg></a>
+  <!-- Hero Carousel -->
+  <section id="hero-carousel" class="hero-carousel">
+    <div class="carousel-slide active">
+      <img src="carousel1.jpeg" alt="Gichuru Memorial School Campus" loading="eager">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Welcome to Gichuru Memorial Senior School</h3>
+          <p>Excellence in Education, Character, and Service</p>
         </div>
       </div>
     </div>
-    <div class="footer-bottom container" style="text-align:center; padding-top:1rem;">
-      &copy; <script>document.write(new Date().getFullYear());</script> Gichuru Memorial School. All rights reserved.<br><span style="color: red;">Powered by <a href="https://www.techbrain.africa" target="_blank" rel="noopener noreferrer" style="color: red;">TechBrain</a>.</span>
+
+    <div class="carousel-slide">
+      <img data-src="carousel2.jpeg" alt="Students Learning" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Nurturing Future Leaders</h3>
+          <p>Quality CBC Education with Strong Values</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel3.jpeg" alt="Sports and Activities" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Holistic Development</h3>
+          <p>Sports, Arts, and Co-curricular Activities</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel4.jpeg" alt="State of the Art Facilities" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Modern Facilities</h3>
+          <p>Creating an Enabling Environment for Learning</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel5.jpeg" alt="Classroom Excellence" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Academic Rigor</h3>
+          <p>Dedicated to High Academic Standards and Success</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel6.jpeg" alt="School Leadership" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Visionary Leadership</h3>
+          <p>Managed for Excellence and Accountability</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel7.jpeg" alt="Resource Center" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Resource Rich</h3>
+          <p>A well-equipped Library for Lifelong Learning</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel8.jpeg" alt="Science Practical" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Practical Skills</h3>
+          <p>Hands-on Learning in our Modern Laboratories</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel9.jpeg" alt="Student Nutrition" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Wholesome Welfare</h3>
+          <p>Nurturing the Body to Empower the Mind</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel10.jpeg" alt="Guidance and Support" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Character Guidance</h3>
+          <p>Personalized Support for Every Student's Journey</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel11.jpeg" alt="Digital Literacy" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Digital Integration</h3>
+          <p>Equipping Students for the 21st Century World</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel12.jpeg" alt="Creative Arts" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Artistic Expression</h3>
+          <p>Identifying and Developing Diverse Talents</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel13.jpeg" alt="Spiritual Life" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Spiritual Growth</h3>
+          <p>Nurturing Faith and Moral Foundation</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel14.jpeg" alt="School Celebrations" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Vibrant Community</h3>
+          <p>Celebrating Our Achievements Together</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel15.jpeg" alt="Stakeholder Engagement" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Strong Partnership</h3>
+          <p>Collaborating with Parents and Community for Success</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel16.jpeg" alt="Vision 2030 Goals" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>National Aspirations</h3>
+          <p>Aligned with Vision 2030 and Global Goals</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel17.jpeg" alt="Student Achievement" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Pathway to Excellence</h3>
+          <p>Determined to Make It Since 1982</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel18.jpeg" alt="Character Development" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Character First</h3>
+          <p>Nurturing Integrity and Responsibility in Every Student</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel19.jpeg" alt="Student Inquiry" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Inspired Discovery</h3>
+          <p>Fostering Curioisity and Love for Lifelong Learning</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel20.jpeg" alt="Classroom Excellence" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Academic Rigor</h3>
+          <p>Striving for Content Mastery and High Achievement</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel21.jpeg" alt="Future Ready" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Future Pioneers</h3>
+          <p>Equipping Students for Global Challenges</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel22.jpeg" alt="Student Voice" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Empowered Learners</h3>
+          <p>Championing Leadership and Self-Expression</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel23.jpeg" alt="Community Support" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Shared Success</h3>
+          <p>Collaborating with Parents for Student Growth</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel24.jpeg" alt="Innovation Spirit" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Creative Excellence</h3>
+          <p>Promoting Innovation and Solution-Oriented Thinking</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel25.jpeg" alt="Ethical Foundation" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Guided by Values</h3>
+          <p>A Strong Moral Compass for a Better Future</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel26.jpeg" alt="Visionary Goals" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Aspiration Without Limits</h3>
+          <p>Encouraging Students to Dream and Achieve Bigg</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel27.jpeg" alt="Diverse Talents" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Holistic Development</h3>
+          <p>Identifying and Nurturing Every Student's Potential</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel28.jpeg" alt="Steady Progress" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Pathway to Greatness</h3>
+          <p>Consistent Growth in Every Academic Year</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel29.jpeg" alt="Inspirational Learning" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Transformative Education</h3>
+          <p>Changing Lives through Quality Instruction</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel30.jpeg" alt="Solid Foundation" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Success Blueprint</h3>
+          <p>Building the Skills for Lifelong Achievement</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel31.jpeg" alt="High Standards" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Commitment to Quality</h3>
+          <p>Maintaining Excellence in All school Areas</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel32.jpeg" alt="Collaboration First" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Stronger Together</h3>
+          <p>Fostering Teamwork and Mutual Support</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel33.jpeg" alt="Student Merit" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Academic Distinction</h3>
+          <p>Recognizing and Celebrating Student Success</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel34.jpeg" alt="Inspired Mentorship" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Passionate Teaching</h3>
+          <p>Guided by Experts Who Care for Student Future</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel35.jpeg" alt="Character First" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Leadership Journey</h3>
+          <p>Developing Confidence to Lead the World</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel36.jpeg" alt="Brighter Tomorrow" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Vision for Africa</h3>
+          <p>Preparing the Next Generation of Thinkers</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel37.jpeg" alt="School Pride" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Determined to Make It</h3>
+          <p>Living Our Motto Since 1982</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-slide">
+      <img data-src="carousel1335.jpeg" alt="Comprehensive Learning" loading="lazy">
+      <div class="carousel-overlay">
+        <div class="container">
+          <h3>Holistic Success</h3>
+          <p>Nurturing Every Aspect of Student Life</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn carousel-prev" aria-label="Previous slide">&lsaquo;</button>
+      <button class="carousel-btn carousel-next" aria-label="Next slide">&rsaquo;</button>
+    </div>
+  </section>
+
+  <!-- Our Identity -->
+  <section class="section bg-light" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="grid grid-3" style="gap: 2rem;">
+        <div class="card text-center" style="border-top: 5px solid var(--primary-green); padding: 2.5rem 1.5rem;">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">🏁</div>
+          <h3 style="color: var(--primary-green); margin-bottom: 1rem; font-size: 1.5rem;">School Motto</h3>
+          <p style="font-style: italic; font-weight: 700; font-size: 1.25rem; color: #333; margin-bottom: 1rem;">"We can
+            Make it!"</p>
+          <p style="font-size: 1rem; line-height: 1.5; color: #666;">The motto speaks of our intentions, to serve as a
+            constant reminder that our vision and objectives are within our grasp.</p>
+        </div>
+        <div class="card text-center" style="border-top: 5px solid var(--primary-green); padding: 2.5rem 1.5rem;">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">🎯</div>
+          <h3 style="color: var(--primary-green); margin-bottom: 1rem; font-size: 1.5rem;">School Mission</h3>
+          <p style="font-size: 1.125rem; line-height: 1.6; color: #333;">"To offer, promote and sustain quality
+            education, identify and develop abilities and talents for the benefit of the individual and society, in
+            order to cope with challenges of the ever changing world"</p>
+        </div>
+        <div class="card text-center" style="border-top: 5px solid var(--primary-green); padding: 2.5rem 1.5rem;">
+          <div style="font-size: 3rem; margin-bottom: 1.5rem;">👁️</div>
+          <h3 style="color: var(--primary-green); margin-bottom: 1rem; font-size: 1.5rem;">Our Vision</h3>
+          <p style="font-size: 1.125rem; line-height: 1.6; color: #333; margin-bottom: 1rem;">"To provide quality
+            holistic education for self reliance"</p>
+          <p style="font-size: 1rem; line-height: 1.5; color: #666;">Our vision, born on ideals that the school was
+            build on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section class="section" style="padding: 4rem 0;">
+    <div class="container">
+      <h2 class="text-center mb-2">Our Core Values</h2>
+      <p class="text-center mb-2" style="max-width: 800px; margin-left: auto; margin-right: auto;">These values define
+        our school culture and guide our daily interactions, ensuring a conducive environment for growth and excellence.
+      </p>
+
+      <div class="grid grid-3" style="gap: 1.5rem; margin-top: 3rem;">
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">⌚ Punctuality</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">Be at the right place, at the right time, doing the right
+            thing.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">💪 Hard work</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To achieve our goals with dedication and perseverance.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">👔 Professionalism</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To keep us focused on the goals and maintain high standards.
+          </p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">🤝 Integrity</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To earn trust from all stakeholders through honesty and
+            transparency.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">🤍 Respect</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To all persons, culture and all shades of opinion.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">🚀 Diligence</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To strive to succeed through careful and persistent work.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">🙏 Courtesy</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To promote and build character through politeness and
+            kindness.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">🐝 Teamwork</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To practice shared responsibility to achieve common goals.
+          </p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">⚖️ Ethics</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">To always do what is right and maintain moral principles.</p>
+        </div>
+        <div class="card" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">⛪ Christian values</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">As a church sponsored school, we subscribe to Christian faith
+            while respecting all religions.</p>
+        </div>
+        <div class="card grid-span-2" style="padding: 1.5rem;">
+          <h3 style="color: var(--primary-green); font-size: 1.25rem; margin-bottom: 0.75rem;">📜 Obedience</h3>
+          <p style="font-size: 0.95rem; line-height: 1.5;">Compliance with school rules and regulations for a
+            disciplined environment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principal's Message -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <div>
+          <h2>Principal's Message</h2>
+          <p style="font-size: 1.125rem; line-height: 1.8;">
+            Welcome to Gichuru Memorial Senior School, where we are committed to nurturing young minds
+            and developing future leaders. Our school provides a conducive learning environment that promotes
+            academic excellence, moral values, and holistic development.
+          </p>
+          <p style="font-size: 1.125rem; line-height: 1.8;">
+            We believe in empowering our students with knowledge, skills, and character that will enable them
+            to excel in their chosen paths and contribute positively to society.
+          </p>
+          <p style="font-size: 1.125rem; line-height: 1.8; font-weight: 600; color: var(--primary-green);">
+            Together, we build excellence.
+          </p>
+        </div>
+        <div class="card"
+          style="padding: 0; overflow: hidden; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+          <img src="princi.jpeg" alt="Principal's Portrait" style="width: 100%; height: auto; display: block;"
+            loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Noticeboard -->
+  <section class="section bg-light">
+    <div class="container">
+      <h2 class="text-center mb-2">Latest Announcements</h2>
+      <div id="noticeboard-container">
+        <div style="margin: 2rem auto;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center mb-2">Quick Access</h2>
+      <div class="grid grid-4">
+        <div class="card">
+          <h3>📚 Academics</h3>
+          <p>Explore our CBC pathways and examination results</p>
+          <a href="academics.html" class="btn btn-primary mt-1">Learn More</a>
+        </div>
+
+        <div class="card">
+          <h3>🏢 Departments</h3>
+          <p>Discover our facilities and student services</p>
+          <a href="departments.html" class="btn btn-primary mt-1">Explore</a>
+        </div>
+
+        <div class="card">
+          <h3>💰 Finance</h3>
+          <p>View tenders, fee payment, and donation options</p>
+          <a href="finance.html" class="btn btn-primary mt-1">View Details</a>
+        </div>
+
+        <div class="card">
+          <h3>📞 Contact Us</h3>
+          <p>Get in touch with us for inquiries</p>
+          <a href="contact.html" class="btn btn-primary mt-1">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="logo.png" alt="Gichuru Memorial Logo" class="footer-logo">
+          <h3>Gichuru Memorial Senior School</h3>
+          <p>P.O Box 459-00902, Kikuyu</p>
+          <p>Tel: 0790-268040</p>
+          <p>Email: gichurumemo@gmail.com</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academics.html">Academics</a>
+          <a href="departments.html">Departments</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>Resources</h3>
+          <a href="finance.html">Tenders</a>
+          <a href="finance.html#fees">Fee Payment</a>
+          <a href="finance.html#donate">Donate</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>Connect With Us</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259 0.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="TikTok">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gichuru Memorial Senior School. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <script src="animations.js"></script>
+  <!-- WhatsApp Floating Button -->
+
+
+  <!-- Scripts -->
   <script src="mobile-menu.js"></script>
+  <script src="carousel.js"></script>
+  <script src="animations.js"></script>
+  <script src="sheets-integration.js"></script>
+  <script>
+    // Load noticeboard on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.SheetsAPI) {
+        window.SheetsAPI.displayNoticeboard();
+      }
+    });
+  </script>
 </body>
+
 </html>
